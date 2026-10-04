@@ -1,0 +1,27 @@
+# macOS
+.DS_Store
+
+# R
+.RData
+.Rhistory
+.Rproj.user/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Ders materyalleri ve yerel calisma klasorleri (depoya dahil degil)
+datasciencefinal/
+Example3/
+StudentPerformance/
+Rstudio/
+knn-dt-svm/
+01-Numpy-Fundamentals-part2/
+01-Python-Fundamentals-part1/
+02-Pandas/
+*.tex
+*.log
+*.Rproj
